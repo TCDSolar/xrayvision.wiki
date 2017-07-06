@@ -11,11 +11,12 @@ Topics:
    * Run tests and code quality checks
    * Make pull request
 * Code quality/standards
-   * PEP8
-   * FLAKE8
-   * McCabe complexity
+   * [pylama](https://github.com/klen/pylama)
+      * PEP8
+      * FLAKE8
+      * McCabe complexity
    * Test coverage
-   * Type hints
+   * Type hints?
 * Developer Documentation
    * New contributor from 0 to pull request in less than an hour?
 * User Documentation
