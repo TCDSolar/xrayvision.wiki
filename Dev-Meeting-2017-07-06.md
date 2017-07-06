@@ -1,7 +1,6 @@
 Attendees:
 
-@samaloney
-
+@samaloney, @pgabor
 
 Topics:
 * Review To Do's from last meeting
@@ -24,6 +23,10 @@ Topics:
    * How To's - small guides aim at user with some experience addressing a specific task
    * Articles - longer pieces address the why and how, historical aspects etc
    * API
+* Weekly Dev Calls
 
 To Do (Specific, Measurable, Assignable, Realistic, Time-related or SMART):
-- [ ] A task 
+- [ ] @samloney Create RHESSI visibility fits test/demo files 2017-07-14
+- [ ] @pgabor Make PR with dummy visibility class @pgabor 2017-07-14
+- [ ] @samaloney Next meeting 2017-07-13 14:00IST
+- [ ] @samaloney Set up pylama, pytest pre-commit script 2017-07-21
