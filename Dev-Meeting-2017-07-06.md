@@ -26,7 +26,7 @@ Topics:
 * Weekly Dev Calls
 
 To Do (Specific, Measurable, Assignable, Realistic, Time-related or SMART):
-- [ ] @samloney Create RHESSI visibility fits test/demo files 2017-07-14
-- [ ] @pgabor Make PR with dummy visibility class 2017-07-14
-- [ ] @samaloney Next meeting 2017-07-13 14:00IST
+- [x] @samloney Create RHESSI visibility fits test/demo files 2017-07-14
+- [x] @pgabor Make PR with dummy visibility class 2017-07-14
+- [x] @samaloney Next meeting 2017-07-13 14:00IST
 - [ ] @samaloney Set up pylama, pytest pre-commit script 2017-07-21
