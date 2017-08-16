@@ -15,5 +15,5 @@ Topics:
    * Start with Hogbom clean
   
 To Do (Specific, Measurable, Assignable, Realistic, Time-related or SMART):
-- [ ] @samaloney Send on some papers describing RHESSI/STIX and imaging concepts 2017-08-05
-- [ ] @pgabor Move dft methods to separate class 2017-08-07
+- [x] @samaloney Send on some papers describing RHESSI/STIX and imaging concepts 2017-08-05
+- [x] @pgabor Move dft methods to separate class 2017-08-07
