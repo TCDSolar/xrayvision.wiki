@@ -7,7 +7,7 @@ Topics:
 * Project [issues](https://github.com/sunpy/xrayvision/issues)
 * CLEAN ?
 * Close the loop from `sunpy.map.Map` to visibilities and back again
-  * will need to extend current `dft_map` and `idft_map` to handle data which is not centred on 0, 0
+  * will need to extend current [`dft_map`](https://github.com/sunpy/xrayvision/blob/master/xrayvision/Visibillity.py#L90) and [`idft_map`](https://github.com/sunpy/xrayvision/blob/master/xrayvision/Visibillity.py#L127) to handle data which is not centred on 0, 0
   * the Map info should match, i.e. crpix, crval etc
 * FITS vis files
   * Make a back projection
